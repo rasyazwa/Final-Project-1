@@ -177,7 +177,7 @@
         </div>
     </div>
 
-    <script src="app-client.js"></script>
+    <<script src="app-client.js"></script>
 const SUPABASE_URL = 'https://fbpynaiukhlfglyyunvr.supabase.co';
 const SUPABASE_ANON_KEY = 'sb_publishable_RNtOPFE-wvRTiNafGAsBJA_2a_wd3PT';
 const supabaseClient = supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
